@@ -1106,7 +1106,7 @@
     await en('Por exemplo:');
     await sayText(it.example.th, folder);
     await wait(300);
-    await en(it.example.en);
+    await en(enFill(it.example.en));
   }
   async function introLetter(s, it) {
     if (it.group !== s.unit) {
@@ -1270,11 +1270,11 @@
         name.textContent = it.rom;
         const r = document.createElement('span');
         r.className = 'muted small vocab-rom';
-        setMixed(r, letterDesc(it) + (it.example ? ` · ${it.example.th} ${it.example.rom}, ${it.example.en}` : ''));
+        setMixed(r, letterDesc(it) + (it.example ? ` · ${it.example.th} ${it.example.rom}, ${enFill(it.example.en)}` : ''));
         text.append(name, r);
         const dot = document.createElement('span');
         dot.className = `dot ${strength(it.id)}`;
-        dot.title = strength(it.id);
+        dot.title = STRENGTH_NAMES[strength(it.id)];
         row.append(play, glyph, text, dot);
         det.appendChild(row);
       }
@@ -1307,11 +1307,11 @@
       r.textContent = it.example.rom;
       const m = document.createElement('span');
       m.className = 'muted';
-      m.textContent = ` · ${it.example.en}`;
+      m.textContent = ` · ${enFill(it.example.en)}`;
       const play = document.createElement('button');
       play.className = 'play';
       play.textContent = '▶';
-      play.setAttribute('aria-label', `Tocar: ${it.example.en}`);
+      play.setAttribute('aria-label', `Tocar: ${enFill(it.example.en)}`);
       play.onclick = () => { silence(); speakThai(it.example.th, voiceFolder(), undefined, { box: null, th, rom: r }).catch(() => {}); };
       ex.append(th, r, m, play);
     }
@@ -2176,7 +2176,7 @@
         }
         const dot = document.createElement('span');
         dot.className = `dot ${strength(it.id)}`;
-        dot.title = strength(it.id);
+        dot.title = STRENGTH_NAMES[strength(it.id)];
         row.append(play, text, dot);
         det.appendChild(row);
       } };
@@ -2196,6 +2196,7 @@
   }
 
   // Strength of a phrase, from its review interval.
+  const STRENGTH_NAMES = { new: 'nova', learning: 'aprendendo', known: 'sabida', mastered: 'dominada' };
   function strength(id) {
     const cards = [store.items[id], store.items[id + '~r']].filter(Boolean);
     if (!cards.length) return 'new';
@@ -3355,7 +3356,7 @@
       tapPart(w.ex, [w.ex], it.example.th, folder);
       queue.push([[w.ex], it.example.th]);
       const ex = h('p', 'rom sound-word');
-      ex.append(w.ex, ` ${it.example.rom} · ${it.example.en}`);
+      ex.append(w.ex, ` ${it.example.rom} · ${enFill(it.example.en)}`);
       ui.reveal.append(ex);
     }
     ui.reveal.hidden = false;
@@ -3485,7 +3486,7 @@
     top.append(h('b', null, c.sound), desc.toLowerCase() !== it.sound ? ` · ${desc.startsWith(it.sound + ', ') ? desc.slice(it.sound.length + 2) : desc}` : '');
     const sub = h('span', 'muted small vocab-rom');
     sub.append(w.name, ` ${it.rom}`);
-    if (w.ex) { parts.push([[w.ex], it.example.th]); sub.append(' · ', w.ex, ` ${it.example.rom}, ${it.example.en}`); }
+    if (w.ex) { parts.push([[w.ex], it.example.th]); sub.append(' · ', w.ex, ` ${it.example.rom}, ${enFill(it.example.en)}`); }
     text.append(top, sub);
     const play = h('button', 'play', '▶');
     play.setAttribute('aria-label', `Tocar: ${c.sound}`);

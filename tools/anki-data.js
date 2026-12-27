@@ -73,7 +73,7 @@ for (const g of window.LETTERS?.groups || []) {
     notes.push({
       guid: it.id, deck: ['Letters', g.title], kind: 'letter', glyph: it.th, name: it.name, nameRom: it.rom || '',
       sound: it.sound || '', say: it.say || '', extra: noteText(it.note),
-      example: ex ? { th: ex.th, rom: ex.rom || '', en: ex.en || '' } : null,
+      example: ex ? { th: ex.th, rom: ex.rom || '', en: fill(ex.en, false, false) || '' } : null,
       audio: [['male', voiced(it.name)], ['female', voiced(it.name)], ...(ex ? [['male', voiced(ex.th)]] : [])],
     });
   }
