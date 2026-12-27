@@ -67,6 +67,7 @@ app/lexicon.js          o significado de cada palavra, para o cartão da palavra
 app/letters.js          os sons, para a aba Sons
 app/tones.js            a tabela do acento, os pares de acento e de sons
 app/drills.js           frases novas para Ouvir
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        de onde vêm as palavras, e as famílias
 app/songs.js            as músicas
 app/app.js              o motor (do curso de tailandês), em português

@@ -812,3 +812,23 @@ for (const line of T.trim().split('\n')) {
 }
 return out;
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Boston": { en: "Boston", match: ["boston"] },
+  "children": { en: "filhos, crianças", match: ["filhos"] },
+  "cafe": { en: "um café (o lugar)", match: ["café"] },
+  "café": { en: "um café (o lugar)", match: [] },
+  "market": { en: "um mercado, uma feira", match: ["mercado"] },
+  "eggs": { en: "ovos", match: ["ovos"] },
+  "kilo": { en: "um quilo", match: ["um quilo"] },
+  "tomatoes": { en: "tomates", match: ["tomates"] },
+  "tonight": { en: "hoje à noite", match: ["hoje à noite"] },
+  "museum": { en: "um museu", match: ["museu"] },
+  "dear": { en: "querido, querida", match: [] },
+  "says": { en: "diz (ele, ela)", match: ["diz"] },
+  "sleep": { en: "dormir", match: [] },
+  "praying": { en: "orando", match: ["orando"] },
+  "Emma": { en: "Emma (um nome)", match: ["emma"] },
+  "said": { en: "disse", match: ["disse"] },
+});

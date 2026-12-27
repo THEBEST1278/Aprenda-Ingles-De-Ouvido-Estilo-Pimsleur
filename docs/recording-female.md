@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 932 recorded so far.
+For a woman: these are the forms a woman says. 0 of 964 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1122,3 +1122,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `df06b147f7` | walk | wók | name of l (letter) |  |
 | `5382bf21e9` | Let's talk and walk. | léts tók aend wók. | example for l: Vamos conversar e caminhar. |  |
 | `2d1f7e5220` | In one hour. | in wan AU-er. | example for h: Em uma hora. |  |
+
+## Short texts
+
+| File name | English | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | OU-pan | Placas na cidade: Aberto |  |
+| `57130ea5e8` | Closed today | klouzd ta-DEI | Placas na cidade: Fechado hoje |  |
+| `f83b6fe3ae` | Exit | ÉG-zit | Placas na cidade: Saída |  |
+| `69358ee70a` | Bathroom | BAE-thruum | Placas na cidade: Banheiro |  |
+| `2f6c536bc2` | Pharmacy | FAAR-ma-si | Placas na cidade: Farmácia |  |
+| `920cbcc311` | Hello! My name is Sarah. | ha-LOU! mai neim iz SÉ-ra. | Sarah se apresenta: Olá! Meu nome é Sarah. |  |
+| `dfe116624c` | I live in Boston. | ai liv in BAAS-tan. | Sarah se apresenta: Moro em Boston. |  |
+| `ce8f79bd96` | I'm thirty, and I'm a teacher. | aim THER-ti, aend aim a TII-tcher. | Sarah se apresenta: Tenho trinta anos e sou professora. |  |
+| `fae5cebce7` | I'm married, and I have two children. | aim MÉ-rid, aend ai haev tuu TCHIL-dran. | Sarah se apresenta: Sou casada e tenho dois filhos. |  |
+| `bb78a2c15e` | Please go to the market. | pliiz gou tuu dha MAAR-kat. | A lista de compras: Por favor, vá ao mercado. |  |
+| `b409b83574` | We need bread, milk, and eggs. | wii niid bréd, milk, aend égz. | A lista de compras: Precisamos de pão, leite e ovos. |  |
+| `e493147cb5` | And a kilo of tomatoes. | aend a KI-lou av ta-MEI-touz. | A lista de compras: E um quilo de tomates. |  |
+| `0dd898244f` | Don't buy fish. It's too expensive. | dount bai fish. its tuu ik-SPÉN-siv. | A lista de compras: Não compre peixe: é caro demais. |  |
+| `215fa7b6c9` | Thank you! See you tonight. | thaenk yuu! sii yuu ta-NAIT. | A lista de compras: Obrigada! Até hoje à noite. |  |
+| `796d1a69b6` | Hi! I'm in Chicago now. | hai! aim in sha-KAA-gou nau. | Uma mensagem de Chicago: Oi! Agora estou em Chicago. |  |
+| `2b59803014` | It's my first time here, and it's very beautiful. | its mai ferst taim hiir, aend its VÉ-ri BYUU-ta-fal. | Uma mensagem de Chicago: É a minha primeira vez aqui, e é muito bonito. |  |
+| `1e270ea50e` | Yesterday I went to the museum. | YÉS-ter-dei ai wént tuu dha myu-ZII-am. | Uma mensagem de Chicago: Ontem fui ao museu. |  |
+| `1dc4a58034` | The food is very good, and it's cheap. | dha fuud iz VÉ-ri gud, aend its tchiip. | Uma mensagem de Chicago: A comida é muito boa e é barata. |  |
+| `61bbcd8311` | It's going to rain tomorrow, so I'm staying at the hotel. | its GOU-ing tuu rein ta-MAA-rou, sou aim STEI-ing aet dha hou-TÉL. | Uma mensagem de Chicago: Amanhã vai chover, então vou ficar no hotel. |  |
+| `bf013fb330` | I miss you! | ai mis yuu! | Uma mensagem de Chicago: Estou com saudade de você! |  |
+| `114cd806fc` | Hello, my dear! How are you today? | ha-LOU, mai dir! hau aar yuu ta-DEI? | Uma mensagem da vovó: Olá, meu amor! Como você está hoje? |  |
+| `448cca345d` | Your mom says you have a fever. | yór maam séz yuu haev a FII-ver. | Uma mensagem da vovó: Sua mãe diz que você está com febre. |  |
+| `5513ec925e` | Drink tea and sleep a lot. | drink tii aend sliip a laat. | Uma mensagem da vovó: Tome chá e durma bastante. |  |
+| `fd0cf40fff` | Don't go to work tomorrow. | dount gou tuu werk ta-MAA-rou. | Uma mensagem da vovó: Não vá ao trabalho amanhã. |  |
+| `2147a25d3c` | I'm praying for you. | aim PREI-ing fór yuu. | Uma mensagem da vovó: Estou orando por você. |  |
+| `54e7ea736a` | Get well soon. God bless you! | guét wél suun. gaad blés yuu! | Uma mensagem da vovó: Melhoras. Deus te abençoe! |  |
+| `cd26944f98` | One day, Emma went to the market. | wan dei, É-ma wént tuu dha MAAR-kat. | A carteira perdida: Um dia, Emma foi ao mercado. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | SA-dan-li shii séd, "wér iz mai WÓ-lat?" | A carteira perdida: De repente ela disse: “Onde está minha carteira?” |  |
+| `3866de8d65` | She was very worried. | shii waaz VÉ-ri WER-id. | A carteira perdida: Ela estava muito preocupada. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | a maen séd, "iz dhis yór WÓ-lat?" | A carteira perdida: Um homem disse: “Esta é a sua carteira?” |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "yés! thaenk yuu!" séd É-ma. | A carteira perdida: “Sim! Obrigada!”, disse Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | in dha énd, shii waaz HAE-pi. "thaenk gaad!" | A carteira perdida: No final ela estava feliz. “Graças a Deus!” |  |
